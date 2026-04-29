@@ -1,0 +1,22 @@
+# Nexus Spatial Project Description
+
+Project: Nexus Spatial — AI Agent Command Center in spatial computing
+An immersive 3D command center for orchestrating, monitoring, and interacting with AI agents using VisionOS + WebXR. Users visualize agent pipelines as 3D node graphs, monitor real-time outputs in spatial panels, build workflows with drag-and-drop in 3D space, and collaborate in shared spatial environments.
+
+Timeline: 6 months to MVP launch (focused on web/WebXR first, VisionOS native later)
+
+Core features:
+- 3D visualization of AI agent pipelines as node graphs
+- Real-time monitoring of agent outputs in spatial panels
+- Drag-and-drop workflow construction in 3D space
+- Multi-user collaboration in shared spatial environments
+- Integration with major AI providers (OpenAI, Anthropic, Google, local models)
+- Workspace and team management
+- Basic billing and usage tracking
+
+Constraints:
+- Small team (aiming for 2-3 developers initially)
+- Technology stack: WebXR (React Three Fiber) for primary client, TypeScript/NestJS for backend
+- Must lead with web/WebXR due to limited Vision Pro installed base (~1M units)
+- Target: Technical teams managing complex AI agent workflows
+- Deployment: Cloud-hosted with horizontal scaling capability
